@@ -370,7 +370,7 @@ nav.main a:hover::after{transform:scaleX(1)}
 .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,70px);align-items:start}
 .hours{list-style:none;margin:0;padding:0;border-top:1px solid var(--line2)}
 .hours li{display:flex;align-items:center;justify-content:space-between;padding-block:11px;border-bottom:1px solid var(--line2);font-size:13.5px}
-.hours li span:last-child{color:var(--ink2);font-variant-numeric:tabular-nums}
+.hours li span:last-child{color:var(--ink2);font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate;text-align:left}
 .hours li.today span:first-child{font-weight:500}
 .hours li.today span:last-child{color:var(--accent)}
 .addr{font-size:13.5px;line-height:1.9;color:var(--ink2);margin-block:18px 20px}
@@ -629,7 +629,7 @@ footer.site{background:var(--ink);color:var(--paper);padding-block:clamp(40px,6v
           </a>
           <a class="chip" href="tel:+201000000000">
             <svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2A2 2 0 0 1 6 3Z"/></svg>
-            0100 000 0000
+            <bdi dir="ltr">0100 000 0000</bdi>
           </a>
         </div>
       </div>
@@ -664,7 +664,7 @@ footer.site{background:var(--ink);color:var(--paper);padding-block:clamp(40px,6v
       <div class="foot-col">
         <h5>تواصل</h5>
         <a href="https://wa.me/201000000000" target="_blank" rel="noopener">واتساب</a>
-        <a href="tel:+201000000000">0100 000 0000</a>
+        <a href="tel:+201000000000"><bdi dir="ltr">0100 000 0000</bdi></a>
         <a href="mailto:hello@naseej.example">hello@naseej.example</a>
       </div>
     </div>
@@ -726,7 +726,7 @@ footer.site{background:var(--ink);color:var(--paper);padding-block:clamp(40px,6v
   <a href="#sizes">المقاسات</a>
   <a href="#lookbook">الأتيليه</a>
   <a href="#visit">الزيارة</a>
-  <div class="foot">القاهرة · 11:00 – 22:00</div>
+  <div class="foot">القاهرة · <bdi dir="ltr">11:00 – 22:00</bdi></div>
 </div>
 
 <!-- ===== toast ===== -->
@@ -1070,7 +1070,7 @@ const placeOrder = () => {
       <div class="ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>
       <h3>طلبك اتسجل</h3>
       <p>هنكلمك على ${phone} نأكد المقاسات والدفع قبل الشحن.</p>
-      <div class="order-no">رقم الطلب: ${order.no}</div>
+      <div class="order-no">رقم الطلب: <bdi dir="ltr">${order.no}</bdi></div>
       <div class="recap">
         ${order.items.map(i => `<div class="sum"><span>${i.name} · ${i.size} × ${i.qty}</span><span>${money(i.price * i.qty)}</span></div>`).join("")}
         <div class="sum total"><span>الإجمالي</span><span>${money(order.total)}</span></div>
