@@ -383,7 +383,7 @@ nav.main a:hover::after{transform:scaleX(1)}
 .chip:hover{background:var(--ink);color:var(--paper);border-color:var(--ink);transform:translateY(-2px)}
 .chip svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.4}
 .visit-media{border-radius:14px;overflow:hidden;margin-block-start:22px}
-.visit-media img{width:100%;height:230px;object-fit:cover}
+.visit-media img{width:100%;height:330px;object-fit:cover}
 
 /* ---------- footer ---------- */
 footer.site{background:var(--ink);color:var(--paper);padding-block:clamp(40px,6vw,72px) 26px}
@@ -609,7 +609,7 @@ footer.site{background:var(--ink);color:var(--paper);padding-block:clamp(40px,6v
         <div class="eyebrow"><span class="num">05</span><span class="dot"></span>الزيارة</div>
         <h2 class="sec-title">تعالى جرّب بنفسك</h2>
       </div>
-      <p class="sec-note">القياس في الأتيليه أحسن من أي جدول. العنوان والمواعيد تحت.</p>
+      <p class="sec-note">القياس في الأتيليه أحسن من أي جدول. المواعيد تحت.</p>
     </div>
     <div class="visit-grid">
       <div class="reveal">
@@ -622,19 +622,10 @@ footer.site{background:var(--ink);color:var(--paper);padding-block:clamp(40px,6v
           <li data-day="4"><span>الخميس</span><span>11:00 – 22:00</span></li>
           <li data-day="5"><span>الجمعة</span><span>14:00 – 22:00</span></li>
         </ul>
-        <div class="addr">
-          <b>الأتيليه</b>
-          27 شارع 9، المعادي، القاهرة — الدور الأول، فوق المخبز.
-          <br>أقرب مترو: ثكنات المعادي، 6 دقايق مشي.
-        </div>
         <div class="contact-row">
           <a class="chip" href="https://wa.me/201000000000?text=%D8%B3%D9%84%D8%A7%D9%85%20%D9%86%D8%B3%D9%8A%D8%AC%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%85%D9%82%D8%A7%D8%B3" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20l1.3-5.2A8.4 8.4 0 1 1 21 11.5Z"/></svg>
             واتساب
-          </a>
-          <a class="chip" href="https://maps.google.com/?q=Maadi+Cairo" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>
-            الخريطة
           </a>
           <a class="chip" href="tel:+201000000000">
             <svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2A2 2 0 0 1 6 3Z"/></svg>
@@ -679,7 +670,7 @@ footer.site{background:var(--ink);color:var(--paper);padding-block:clamp(40px,6v
     </div>
     <div class="foot-bottom">
       <span>© 2026 نسيج. كل الحقوق محفوظة.</span>
-      <span>نسخة عرض — الأسماء والأسعار والعنوان للتوضيح.</span>
+      <span>نسخة عرض — الأسماء والأسعار للتوضيح.</span>
     </div>
   </div>
 </footer>
@@ -735,7 +726,7 @@ footer.site{background:var(--ink);color:var(--paper);padding-block:clamp(40px,6v
   <a href="#sizes">المقاسات</a>
   <a href="#lookbook">الأتيليه</a>
   <a href="#visit">الزيارة</a>
-  <div class="foot">27 شارع 9، المعادي · 11:00 – 22:00</div>
+  <div class="foot">القاهرة · 11:00 – 22:00</div>
 </div>
 
 <!-- ===== toast ===== -->
@@ -752,16 +743,16 @@ const SHIP = 60, FREE_OVER = 2000;
 
 /* ---------------- data ---------------- */
 const PRODUCTS = [
-  { id:"h1", name:"هودي ثقيل — رمادي", cat:"هوديز", catKey:"hoodies", price:1390, photo:"30257616", tag:"الأكثر طلبًا",
+  { id:"h1", name:"هودي ثقيل — رمادي", cat:"هوديز", catKey:"hoodies", price:1390, photo:"30257624", tag:"الأكثر طلبًا",
     desc:"قطن مبطن 420 جرام، كابوشة مزدوجة، وجيب أمامي واسع. تقيل وبيدفّي من غير ما يتقل.",
     stock:{S:4,M:9,L:6,XL:3,XXL:1} },
   { id:"h2", name:"هودي ثقيل — بيج", cat:"هوديز", catKey:"hoodies", price:1390, photo:"5840463", tag:"",
     desc:"نفس الهودي بلون بيج هادي. صبغة ثابتة مش بتغيّر بعد الغسيل.",
     stock:{S:3,M:7,L:5,XL:2,XXL:0} },
-  { id:"h3", name:"هودي أوفر سايز — أسود", cat:"هوديز", catKey:"hoodies", price:1450, photo:"28701950", tag:"آخر قطع",
+  { id:"h3", name:"هودي أوفر سايز — أسود", cat:"هوديز", catKey:"hoodies", price:1450, photo:"6311619", tag:"آخر قطع",
     desc:"قصّة واسعة بكتف مسقوط، وطول 72 سم في مقاس L. الكابوشة بتقف مرفوعة لوحدها.",
     stock:{S:2,M:5,L:0,XL:4,XXL:2} },
-  { id:"h4", name:"هودي مبطن — رمادي فاتح", cat:"هوديز", catKey:"hoodies", price:1490, photo:"30257619", tag:"",
+  { id:"h4", name:"هودي مبطن — رمادي مغسول", cat:"هوديز", catKey:"hoodies", price:1490, photo:"34421368", tag:"",
     desc:"بطانة خفيفة من جوه، وكم مطاط عند الرسغ. دافي في الشتا من غير طبقات.",
     stock:{S:2,M:4,L:5,XL:2,XXL:1} },
   { id:"h5", name:"هودي بجيب — رمادي", cat:"هوديز", catKey:"hoodies", price:1290, photo:"5319493", tag:"",
